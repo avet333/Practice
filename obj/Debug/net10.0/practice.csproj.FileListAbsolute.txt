@@ -1,0 +1,14 @@
+/home/avet/CS/practice/bin/Debug/net10.0/practice
+/home/avet/CS/practice/bin/Debug/net10.0/practice.deps.json
+/home/avet/CS/practice/bin/Debug/net10.0/practice.runtimeconfig.json
+/home/avet/CS/practice/bin/Debug/net10.0/practice.dll
+/home/avet/CS/practice/bin/Debug/net10.0/practice.pdb
+/home/avet/CS/practice/obj/Debug/net10.0/practice.GeneratedMSBuildEditorConfig.editorconfig
+/home/avet/CS/practice/obj/Debug/net10.0/practice.AssemblyInfoInputs.cache
+/home/avet/CS/practice/obj/Debug/net10.0/practice.AssemblyInfo.cs
+/home/avet/CS/practice/obj/Debug/net10.0/practice.csproj.CoreCompileInputs.cache
+/home/avet/CS/practice/obj/Debug/net10.0/practice.dll
+/home/avet/CS/practice/obj/Debug/net10.0/refint/practice.dll
+/home/avet/CS/practice/obj/Debug/net10.0/practice.pdb
+/home/avet/CS/practice/obj/Debug/net10.0/practice.genruntimeconfig.cache
+/home/avet/CS/practice/obj/Debug/net10.0/ref/practice.dll
